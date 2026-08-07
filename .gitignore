@@ -1,0 +1,38 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.local
+*.env
+
+# Databases (created at runtime)
+*.db
+*.sqlite3
+hemara.db
+
+# Logs (created at runtime)
+logs/
+*.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Packaging / distribution
+build/
+dist/
+*.egg-info/
