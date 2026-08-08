@@ -1,0 +1,137 @@
+{
+  "_disclaimer": "OFFLINE FALLBACK SAMPLE — used only when MFapi.in cannot be reached. Fund houses and scheme names are fictional; NAV figures are illustrative, not live market data. When MFapi.in is reachable, hemara/data/mfapi_client.py uses real public data instead of this file.",
+  "schemes": [
+    {
+      "scheme_code": "SAMPLE-LC-01",
+      "scheme_name": "Meridian Large Cap Growth Fund",
+      "fund_house": "Meridian Asset Management (fictional)",
+      "category": "Large Cap",
+      "risk_level": "moderate",
+      "expense_ratio_percent": 1.15,
+      "nav_history": [
+        {"date": "01-09-2025", "nav": 82.10},
+        {"date": "01-10-2025", "nav": 83.40},
+        {"date": "01-11-2025", "nav": 84.05},
+        {"date": "01-12-2025", "nav": 85.90},
+        {"date": "01-01-2026", "nav": 86.30},
+        {"date": "01-02-2026", "nav": 85.10},
+        {"date": "01-03-2026", "nav": 87.55},
+        {"date": "01-04-2026", "nav": 88.70},
+        {"date": "01-05-2026", "nav": 89.95},
+        {"date": "01-06-2026", "nav": 90.40},
+        {"date": "01-07-2026", "nav": 91.80},
+        {"date": "01-08-2026", "nav": 92.60}
+      ]
+    },
+    {
+      "scheme_code": "SAMPLE-FC-01",
+      "scheme_name": "Northbridge Flexi Cap Fund",
+      "fund_house": "Northbridge Capital (fictional)",
+      "category": "Flexi Cap",
+      "risk_level": "moderate",
+      "expense_ratio_percent": 1.35,
+      "nav_history": [
+        {"date": "01-09-2025", "nav": 45.20},
+        {"date": "01-10-2025", "nav": 46.10},
+        {"date": "01-11-2025", "nav": 45.80},
+        {"date": "01-12-2025", "nav": 47.30},
+        {"date": "01-01-2026", "nav": 48.10},
+        {"date": "01-02-2026", "nav": 47.60},
+        {"date": "01-03-2026", "nav": 49.00},
+        {"date": "01-04-2026", "nav": 49.85},
+        {"date": "01-05-2026", "nav": 50.70},
+        {"date": "01-06-2026", "nav": 51.20},
+        {"date": "01-07-2026", "nav": 52.40},
+        {"date": "01-08-2026", "nav": 53.10}
+      ]
+    },
+    {
+      "scheme_code": "SAMPLE-MC-01",
+      "scheme_name": "Sundial Midcap Opportunities Fund",
+      "fund_house": "Sundial Fund House (fictional)",
+      "category": "Mid Cap",
+      "risk_level": "high",
+      "expense_ratio_percent": 1.55,
+      "nav_history": [
+        {"date": "01-09-2025", "nav": 61.00},
+        {"date": "01-10-2025", "nav": 63.50},
+        {"date": "01-11-2025", "nav": 60.90},
+        {"date": "01-12-2025", "nav": 65.20},
+        {"date": "01-01-2026", "nav": 67.80},
+        {"date": "01-02-2026", "nav": 64.10},
+        {"date": "01-03-2026", "nav": 69.40},
+        {"date": "01-04-2026", "nav": 71.00},
+        {"date": "01-05-2026", "nav": 68.50},
+        {"date": "01-06-2026", "nav": 73.20},
+        {"date": "01-07-2026", "nav": 75.60},
+        {"date": "01-08-2026", "nav": 77.10}
+      ]
+    },
+    {
+      "scheme_code": "SAMPLE-SC-01",
+      "scheme_name": "Harborlight Small Cap Fund",
+      "fund_house": "Harborlight Investments (fictional)",
+      "category": "Small Cap",
+      "risk_level": "high",
+      "expense_ratio_percent": 1.75,
+      "nav_history": [
+        {"date": "01-09-2025", "nav": 28.40},
+        {"date": "01-10-2025", "nav": 30.10},
+        {"date": "01-11-2025", "nav": 27.80},
+        {"date": "01-12-2025", "nav": 31.50},
+        {"date": "01-01-2026", "nav": 33.20},
+        {"date": "01-02-2026", "nav": 29.90},
+        {"date": "01-03-2026", "nav": 34.60},
+        {"date": "01-04-2026", "nav": 36.10},
+        {"date": "01-05-2026", "nav": 33.80},
+        {"date": "01-06-2026", "nav": 37.90},
+        {"date": "01-07-2026", "nav": 39.50},
+        {"date": "01-08-2026", "nav": 41.20}
+      ]
+    },
+    {
+      "scheme_code": "SAMPLE-DEBT-01",
+      "scheme_name": "Coastal Trust Short Duration Debt Fund",
+      "fund_house": "Coastal Trust Asset Management (fictional)",
+      "category": "Debt",
+      "risk_level": "low",
+      "expense_ratio_percent": 0.55,
+      "nav_history": [
+        {"date": "01-09-2025", "nav": 24.10},
+        {"date": "01-10-2025", "nav": 24.22},
+        {"date": "01-11-2025", "nav": 24.35},
+        {"date": "01-12-2025", "nav": 24.48},
+        {"date": "01-01-2026", "nav": 24.61},
+        {"date": "01-02-2026", "nav": 24.74},
+        {"date": "01-03-2026", "nav": 24.88},
+        {"date": "01-04-2026", "nav": 25.02},
+        {"date": "01-05-2026", "nav": 25.16},
+        {"date": "01-06-2026", "nav": 25.31},
+        {"date": "01-07-2026", "nav": 25.46},
+        {"date": "01-08-2026", "nav": 25.61}
+      ]
+    },
+    {
+      "scheme_code": "SAMPLE-HYB-01",
+      "scheme_name": "Meridian Balanced Advantage Fund",
+      "fund_house": "Meridian Asset Management (fictional)",
+      "category": "Hybrid",
+      "risk_level": "moderate",
+      "expense_ratio_percent": 1.05,
+      "nav_history": [
+        {"date": "01-09-2025", "nav": 38.20},
+        {"date": "01-10-2025", "nav": 38.90},
+        {"date": "01-11-2025", "nav": 38.60},
+        {"date": "01-12-2025", "nav": 39.70},
+        {"date": "01-01-2026", "nav": 40.10},
+        {"date": "01-02-2026", "nav": 39.80},
+        {"date": "01-03-2026", "nav": 40.90},
+        {"date": "01-04-2026", "nav": 41.50},
+        {"date": "01-05-2026", "nav": 42.00},
+        {"date": "01-06-2026", "nav": 42.40},
+        {"date": "01-07-2026", "nav": 43.10},
+        {"date": "01-08-2026", "nav": 43.70}
+      ]
+    }
+  ]
+}
